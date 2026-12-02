@@ -830,3 +830,5 @@ Alex is a graduate of the University of Moscow and has worked on robotics, algor
 ---
 
 > A professional knows several languages and learns new ones as needed. There is no “one true language.”
+
+## Text manipulation
