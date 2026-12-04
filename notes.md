@@ -836,3 +836,4 @@ Alex is a graduate of the University of Moscow and has worked on robotics, algor
 std::string is an alias for `std::basic_string<char>`.
 
 The idea of _regular expressions_ is to define a “pattern” to look for in a text.  
+We use “w” to mean a letter instead of “l,” because l can be confused with 1.  
