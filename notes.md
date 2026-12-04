@@ -837,3 +837,17 @@ std::string is an alias for `std::basic_string<char>`.
 
 The idea of _regular expressions_ is to define a “pattern” to look for in a text.  
 We use “w” to mean a letter instead of “l,” because l can be confused with 1.  
+
+`\w{2}\s*\d{5}(-\d{4})?`
+
+`?` means optional.  
+`*` means 0 or more.  
+`+` means 1 or more.  
+`|` means “or.”  
+`{n}` means exactly n.  
+`{n,}` means n or more.  
+`{n, m}` means minimum n and maximum m.  
+`(` for creating sub-patterns (aka, “grouping”).  
+`-` is used to specify a range: `[1-5]` or `[a-z]`.  
+
+The `\w`, `\d`, `\s`, etc. are special characters for the character classes `[:alnum:]`, `[:digit:]`, `[:space:]`, etc.  
