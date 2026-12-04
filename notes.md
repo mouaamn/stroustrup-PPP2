@@ -851,3 +851,5 @@ We use “w” to mean a letter instead of “l,” because l can be confused wi
 `-` is used to specify a range: `[1-5]` or `[a-z]`.  
 
 The `\w`, `\d`, `\s`, etc. are special characters for the character classes `[:alnum:]`, `[:digit:]`, `[:space:]`, etc.  
+
+To represent the above regex in a C++ string we have to write `"\\w{2}\\s*\\d{5}(-\\d{4})?"`, and if we want to add `"` we also have to backslash it. This got so annoying that C++ and other languages have introduced the notion of _raw string literals:_ `R"(\w{2}\s*\d{5}(-\d{4})?)"`.  
