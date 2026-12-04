@@ -856,3 +856,8 @@ To represent the above regex in a C++ string we have to write `"\\w{2}\\s*\\d{5}
 
 In `std::smatch` the “s” stand for “sub” or “string.”  
 `smatch[0]` stores a full-match, but `smatch[1+]` store sub-matches (aka, anything that are sub-patterns: “()”).  
+
+There are two basic uses of regular expression:
+
+- Searching: `regex_search()` checks if any portion of the string matchs the regex.     
+- Matching: `regex_match()` checks if the whole string is a match for the regex.  
