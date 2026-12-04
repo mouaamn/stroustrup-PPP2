@@ -834,3 +834,5 @@ Alex is a graduate of the University of Moscow and has worked on robotics, algor
 ## Text manipulation
 
 std::string is an alias for `std::basic_string<char>`.
+
+The idea of _regular expressions_ is to define a “pattern” to look for in a text.  
