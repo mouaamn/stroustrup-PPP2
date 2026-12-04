@@ -861,3 +861,8 @@ There are two basic uses of regular expression:
 
 - Searching: `regex_search()` checks if any portion of the string matchs the regex.     
 - Matching: `regex_match()` checks if the whole string is a match for the regex.  
+
+std::regex checks the syntax and throws an exception of type std::regex_error if it's illegal.  
+
+For a full description of the syntax look up a documentation.  
+An implementation of regex may provide more character classes.  
