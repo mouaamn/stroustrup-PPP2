@@ -9,7 +9,8 @@ A _whitespace_ is a space, a newline, or a tab.
 A program is _type-safe_ when it uses types according to their rules.  
 _Narrowing conversions_ happen when values, when converted, they lose data (e.g., float to int).
 
-We prefer _universal and uniform initialization `{}`,_ but we use `=` out of habit.
+We prefer _universal and uniform initialization `{}`,_ but we use `=` out of habit.  
+Tho, with `auto` we tend to use `=`, because there is no potential narrowing conversion.
 
 ## Computation
 
