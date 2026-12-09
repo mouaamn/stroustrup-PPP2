@@ -507,6 +507,7 @@ There are “smart pointers” in STL that compensate for the weaknesses of the 
 Beware that compilers often have a “debug mode” where they by default initialize variables to a predictable value. Turning off the debug features to ship a program, to run an optimizer, or simply to compile on a different machine, a program may suddenly run differently, because of uninitialized variables.
 
     int* p = nullptr; // C++11
+    // both used in older code
     int* p = NULL;
     int* p = 0;
 
