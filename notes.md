@@ -527,6 +527,8 @@ You can't `delete` twice, because the _free store manager_ may have â€œrecycledâ
 
 Why do we have to bother with freeing memory? Can't the compiler figure out when we don't need a piece of memory anymore and just recycle it without human intervention? It can. That's called _automatic garbage collection_ or just _garbage collection._ Unfortunately, it isn't cost-free and ideal for all kinds of applications. You can plug one into your C++ program. [See](https://www.hboehm.info/gc/).
 
+A reference and a pointer are both implemented using a memory address. They just use that address differently to provide you with slighlty different facilities.
+
 > Programmers consider leaks as a proof of sloppiness.
 
 Both the `.` and the `->` operators are called _member access operators._
